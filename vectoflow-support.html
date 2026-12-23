@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>תמיכה / Support - VectoFlow</title><style>
+:root{--bg:#0a0e24;--card:rgba(28,36,72,.88);--gold:#e8ce98;--text:#f4f7ff;--muted:#c2cde8;--accent:#3ce8b5}
+*{box-sizing:border-box}body{margin:0;padding:28px 16px;font-family:'Segoe UI',Rubik,Arial,sans-serif;background:radial-gradient(circle at 20% 0%,#1d2a5e 0%,var(--bg) 60%);color:var(--text);line-height:1.7}
+.wrap{max-width:780px;margin:0 auto;background:var(--card);border:1.5px solid rgba(232,206,152,.55);border-radius:24px;padding:28px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid rgba(232,206,152,.28);padding-bottom:14px;margin-bottom:20px}
+h1{margin:0;font-size:1.55rem;color:var(--gold)}h2{font-size:1.15rem;color:var(--accent);margin-top:22px}
+.toggle{background:linear-gradient(180deg,#5be88b,#158c43);color:#fff;border:1.5px solid var(--gold);border-radius:999px;padding:7px 18px;font-weight:700;cursor:pointer}
+.muted{color:var(--muted);font-size:.92rem}.box{background:rgba(255,212,59,.12);border:1px solid rgba(255,212,59,.45);padding:10px 14px;border-radius:12px}
+.faq{background:rgba(16,22,50,.55);border:1px solid rgba(232,206,152,.28);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+a{color:#7dd3fc}.hidden{display:none}
+</style></head><body><div class="wrap">
+<div class="top"><h1 id="pageTitle" data-he="תמיכה - VectoFlow" data-en="Support - VectoFlow">תמיכה - VectoFlow</h1>
+<button type="button" class="toggle" id="langBtn">English</button></div>
+<div id="secHe" lang="he" dir="rtl">
+<h2>שאלות נפוצות</h2>
+<div class="faq"><strong>איך משחקים?</strong><br>מקישים על חץ, והוא יוצא מהלוח לכיוון שאליו הוא מצביע. חץ שחסום על ידי חץ אחר לא יכול לצאת, ונוגס לב. צריך למצוא את הסדר הנכון ולפנות את כל הלוח.</div>
+<div class="faq"><strong>נגמרו הלבבות</strong><br>אפשר להתחיל את השלב מחדש. במצב זן (בהגדרות) לא מאבדים לבבות.</div>
+<div class="faq"><strong>נתקעתי בשלב</strong><br>כפתור הרמז מסמן חץ שאפשר להוציא עכשיו. לכל אחד מ-1,000 השלבים יש פתרון.</div>
+<div class="faq"><strong>הלוח גדול מדי</strong><br>צובטים כדי להגדיל או להקטין, גוררים כדי להזיז, ומקישים פעמיים כדי למרכז.</div>
+<div class="faq"><strong>יש פרסומות?</strong><br>כן, באנר בתחתית המסך. את בחירת ההסכמה לפרסומות אפשר לשנות בהגדרות, תחת Privacy &amp; Ads.</div>
+<div class="faq"><strong>איך מכבים צלילים או רטט?</strong><br>בהגדרות: Zen Soundscape לצלילים ו-Tactile Haptics לרטט.</div>
+<h2>יצירת קשר</h2>
+<div class="box">מצאת תקלה או יש לך רעיון? כתבו לנו: <a href="mailto:eonandad@gmail.com" dir="ltr">eonandad@gmail.com</a><br><span class="muted">גרסה 2.0.1</span></div>
+</div>
+<div id="secEn" lang="en" dir="ltr" class="hidden">
+<h2>FAQ</h2>
+<div class="faq"><strong>How do I play?</strong><br>Tap an arrow and it glides off the board in the direction it points. An arrow blocked by another arrow can't leave and costs a heart. Find the right order and clear the board.</div>
+<div class="faq"><strong>I ran out of hearts</strong><br>Restart the level. In Zen Mode (in Settings) you don't lose hearts.</div>
+<div class="faq"><strong>I'm stuck</strong><br>The hint button highlights an arrow that can leave now. Every one of the 1,000 levels has a solution.</div>
+<div class="faq"><strong>The board is too big</strong><br>Pinch to zoom, drag to pan, and double-tap to recenter.</div>
+<div class="faq"><strong>Are there ads?</strong><br>Yes, a banner at the bottom of the screen. You can change your ad consent choice in Settings under Privacy &amp; Ads.</div>
+<div class="faq"><strong>How do I turn off sound or vibration?</strong><br>In Settings: Zen Soundscape for sound and Tactile Haptics for vibration.</div>
+<h2>Contact</h2>
+<div class="box">Found a bug or have an idea? Email us: <a href="mailto:eonandad@gmail.com" dir="ltr">eonandad@gmail.com</a><br><span class="muted">Version 2.0.1</span></div>
+</div></div><script>
+const b=document.getElementById('langBtn'),he=document.getElementById('secHe'),en=document.getElementById('secEn'),t=document.getElementById('pageTitle');
+b.addEventListener('click',()=>{const s=!he.classList.contains('hidden');he.classList.toggle('hidden',s);en.classList.toggle('hidden',!s);
+document.documentElement.lang=s?'en':'he';document.documentElement.dir=s?'ltr':'rtl';t.textContent=s?t.dataset.en:t.dataset.he;b.textContent=s?'עברית':'English';});
+</script></body></html>
