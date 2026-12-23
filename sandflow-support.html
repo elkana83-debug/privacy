@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>תמיכה / Support - בקבוקים וחול (Sand Flow)</title><style>
+:root{--bg:#0a0e24;--card:rgba(28,36,72,.88);--gold:#e8ce98;--text:#f4f7ff;--muted:#c2cde8;--accent:#3ce8b5}
+*{box-sizing:border-box}body{margin:0;padding:28px 16px;font-family:'Segoe UI',Rubik,Arial,sans-serif;background:radial-gradient(circle at 20% 0%,#1d2a5e 0%,var(--bg) 60%);color:var(--text);line-height:1.7}
+.wrap{max-width:780px;margin:0 auto;background:var(--card);border:1.5px solid rgba(232,206,152,.55);border-radius:24px;padding:28px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid rgba(232,206,152,.28);padding-bottom:14px;margin-bottom:20px}
+h1{margin:0;font-size:1.55rem;color:var(--gold)}h2{font-size:1.15rem;color:var(--accent);margin-top:22px}
+.toggle{background:linear-gradient(180deg,#5be88b,#158c43);color:#fff;border:1.5px solid var(--gold);border-radius:999px;padding:7px 18px;font-weight:700;cursor:pointer}
+.muted{color:var(--muted);font-size:.92rem}.box{background:rgba(255,212,59,.12);border:1px solid rgba(255,212,59,.45);padding:10px 14px;border-radius:12px}
+.faq{background:rgba(16,22,50,.55);border:1px solid rgba(232,206,152,.28);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+a{color:#7dd3fc}.hidden{display:none}
+</style></head><body><div class="wrap">
+<div class="top"><h1 id="pageTitle" data-he="תמיכה - בקבוקים וחול (Sand Flow)" data-en="Support - Sand Flow">תמיכה - בקבוקים וחול (Sand Flow)</h1>
+<button type="button" class="toggle" id="langBtn">English</button></div>
+<div id="secHe" lang="he" dir="rtl">
+<h2>שאלות נפוצות</h2>
+<div class="faq"><strong>איך משחקים?</strong><br>מקישים על בקבוק כדי להרים אותו, ואז על בקבוק אחר כדי לשפוך. אפשר לשפוך חול רק על חול באותו צבע או לבקבוק ריק. בקבוק שמתמלא בצבע אחד נסגר בפקק.</div>
+<div class="faq"><strong>צריך אינטרנט?</strong><br>אפשר לשחק בלי חיבור. חיבור לאינטרנט נדרש רק כדי לצפות בפרסומת עם פרס.</div>
+<div class="faq"><strong>יש פרסומות?</strong><br>כן, פרסומות וידאו עם פרס, ורק כשבוחרים לצפות בהן כדי לקבל רמז, ביטול מהלך, בקבוק נוסף או מטבעות כפולים.</div>
+<div class="faq"><strong>איך מכבים צלילים, מוזיקה או רטט?</strong><br>בכפתור ההגדרות (גלגל שיניים) בפינת המסך. שם אפשר גם לעבור בין עברית לאנגלית.</div>
+<div class="faq"><strong>נתקעתי בשלב</strong><br>אפשר לבטל מהלך, לבקש רמז או להוסיף בקבוק ריק מהכפתורים בתחתית המסך. כל השלבים נבדקו ואפשר לפתור אותם.</div>
+<h2>יצירת קשר</h2>
+<div class="box">מצאת תקלה או יש לך רעיון? כתבו לנו: <a href="mailto:eonandad@gmail.com" dir="ltr">eonandad@gmail.com</a><br><span class="muted">גרסה 4.1.1 (12)</span></div>
+</div>
+<div id="secEn" lang="en" dir="ltr" class="hidden">
+<h2>FAQ</h2>
+<div class="faq"><strong>How do I play?</strong><br>Tap a bottle to pick it up, then tap another bottle to pour. Sand can only go onto the same color or into an empty bottle. A bottle filled with one color is sealed with a cork.</div>
+<div class="faq"><strong>Do I need the Internet?</strong><br>You can play without a connection. A connection is only needed to watch a rewarded ad.</div>
+<div class="faq"><strong>Are there ads?</strong><br>Yes, rewarded video ads, shown only when you choose to watch one for a hint, an undo, an extra bottle or double coins.</div>
+<div class="faq"><strong>How do I turn off sound, music or vibration?</strong><br>Use the Settings gear in the top corner. You can also switch between Hebrew and English there.</div>
+<div class="faq"><strong>I'm stuck</strong><br>Use Undo, Hint or Add Bottle at the bottom of the screen. Every level has been checked to be solvable.</div>
+<h2>Contact</h2>
+<div class="box">Found a bug or have an idea? Email us: <a href="mailto:eonandad@gmail.com" dir="ltr">eonandad@gmail.com</a><br><span class="muted">Version 4.1.1 (12)</span></div>
+</div></div><script>
+const b=document.getElementById('langBtn'),he=document.getElementById('secHe'),en=document.getElementById('secEn'),t=document.getElementById('pageTitle');
+b.addEventListener('click',()=>{const s=!he.classList.contains('hidden');he.classList.toggle('hidden',s);en.classList.toggle('hidden',!s);
+document.documentElement.lang=s?'en':'he';document.documentElement.dir=s?'ltr':'rtl';t.textContent=s?t.dataset.en:t.dataset.he;b.textContent=s?'עברית':'English';});
+</script></body></html>
