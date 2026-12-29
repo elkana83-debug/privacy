@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>תמיכה / Support - פריזם גריד (Prism Grid)</title>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; max-width: 780px; margin: 32px auto; padding: 0 16px; line-height: 1.7; color: #3b2412; background: #f6e2b8; }
+    .card { background: #fff8ea; border-radius: 18px; padding: 28px; }
+    h1, h2 { color: #6a3b12; }
+    a { color: #0b6b3a; }
+    .hidden { display: none; }
+    button { border: 0; border-radius: 999px; padding: 8px 16px; background: #1f9d4a; color: white; font-weight: 700; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <p><button type="button" id="langBtn">English</button></p>
+    <div id="he">
+      <h1>תמיכה - פריזם גריד</h1>
+      <h2>איך משחקים?</h2>
+      <p>גוררים צורה מהמגש אל הלוח. כששורה או טור מתמלאים, הם נעלמים.</p>
+      <h2>צריך אינטרנט?</h2>
+      <p>אפשר לשחק בלי חיבור לאינטרנט. חיבור נדרש רק לפרסומות.</p>
+      <h2>יש פרסומות?</h2>
+      <p>כן. יש באנר, פרסומת מסך מלא מדי פעם, ופרסומת עם פרס רק כשבוחרים לצפות בה כדי לקבל בוסטר או להמשיך משחק.</p>
+      <h2>איך מחליפים שפה או מכבים צליל?</h2>
+      <p>לוחצים על גלגל השיניים במסך הבית.</p>
+      <h2>יצירת קשר</h2>
+      <p>כתבו אל <a href="mailto:eonandad@gmail.com">eonandad@gmail.com</a> וציינו את סוג המכשיר וגרסת המערכת.</p>
+      <p>גרסה 2.4.0 (3)</p>
+    </div>
+    <div id="en" class="hidden" lang="en" dir="ltr">
+      <h1>Support - Prism Grid</h1>
+      <h2>How do I play?</h2>
+      <p>Drag a shape from the tray onto the board. A full row or column clears.</p>
+      <h2>Do I need the internet?</h2>
+      <p>You can play without an internet connection. A connection is needed for ads.</p>
+      <h2>Are there ads?</h2>
+      <p>Yes. There is a banner, an occasional full-screen ad, and a rewarded ad only when you choose to watch one for a booster or to continue a game.</p>
+      <h2>How do I change language or mute sound?</h2>
+      <p>Tap the gear on the home screen.</p>
+      <h2>Contact</h2>
+      <p>Email <a href="mailto:eonandad@gmail.com">eonandad@gmail.com</a> and include your device model and OS version.</p>
+      <p>Version 2.4.0 (3)</p>
+    </div>
+  </div>
+  <script>
+    const btn = document.getElementById('langBtn');
+    const he = document.getElementById('he');
+    const en = document.getElementById('en');
+    btn.addEventListener('click', () => {
+      const showEn = he.classList.contains('hidden') === false;
+      he.classList.toggle('hidden', showEn);
+      en.classList.toggle('hidden', !showEn);
+      btn.textContent = showEn ? 'עברית' : 'English';
+      document.documentElement.lang = showEn ? 'en' : 'he';
+      document.documentElement.dir = showEn ? 'ltr' : 'rtl';
+    });
+  </script>
+</body>
+</html>

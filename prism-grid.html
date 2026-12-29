@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>מדיניות פרטיות / Privacy Policy - פריזם גריד (Prism Grid)</title>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; max-width: 780px; margin: 32px auto; padding: 0 16px; line-height: 1.7; color: #3b2412; background: #f6e2b8; }
+    .card { background: #fff8ea; border-radius: 18px; padding: 28px; }
+    h1, h2 { color: #6a3b12; }
+    .muted { color: #7a5530; }
+    a { color: #0b6b3a; }
+    .hidden { display: none; }
+    button { border: 0; border-radius: 999px; padding: 8px 16px; background: #1f9d4a; color: white; font-weight: 700; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <p><button type="button" id="langBtn">English</button></p>
+    <div id="he">
+      <h1>מדיניות פרטיות - פריזם גריד</h1>
+      <p class="muted">עודכן: 29 בדצמבר 2026 | גרסה 2.4.0 (3)</p>
+      <p>המשחק פריזם גריד, מזהה com.prismgrid.puzzle, שומר את ההתקדמות על המכשיר. אין הרשמה ואין חשבון.</p>
+      <h2>מה נשמר במכשיר</h2>
+      <p>שלבים, ניקוד, מטבעות, בוסטרים, ערכות עיצוב והגדרות נשמרים רק אצלך. מחיקת האפליקציה מוחקת את המידע הזה.</p>
+      <h2>פרסומות</h2>
+      <p>המשחק מציג פרסומות של Google AdMob: באנר, פרסומת מסך מלא מדי פעם, ופרסומת עם פרס רק כשבוחרים לצפות בה. Google יכולה לאסוף מזהה פרסום, כתובת IP, סוג מכשיר ומידע על הצפייה בפרסומת, לפי המדיניות שלה: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+      <h2>הסכמה</h2>
+      <p>איפה שהחוק דורש, מופיעה בקשת הסכמה לפני פרסומות מותאמות. באייפון מופיעה גם בקשת מעקב של Apple. אפשר לשחק גם אם מסרבים.</p>
+      <h2>ילדים</h2>
+      <p>המשחק לא מיועד במיוחד לילדים מתחת לגיל 13.</p>
+      <h2>יצירת קשר</h2>
+      <p>לשאלות פרטיות: <a href="mailto:eonandad@gmail.com">eonandad@gmail.com</a></p>
+    </div>
+    <div id="en" class="hidden" lang="en" dir="ltr">
+      <h1>Privacy Policy - Prism Grid</h1>
+      <p class="muted">Updated: December 29, 2026 | Version 2.4.0 (3)</p>
+      <p>Prism Grid (com.prismgrid.puzzle) stores progress on your device. There is no account and no sign-in.</p>
+      <h2>What stays on the device</h2>
+      <p>Levels, score, coins, boosters, themes, and settings stay on your device. Deleting the app deletes that local data.</p>
+      <h2>Ads</h2>
+      <p>The game shows Google AdMob ads: a banner, an occasional full-screen ad, and a rewarded ad only when you choose to watch one. Google may collect an advertising ID, IP address, device type, and ad interaction data under its policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+      <h2>Consent</h2>
+      <p>Where the law requires it, a consent form appears before personalized ads. On iPhone, Apple's tracking prompt may also appear. The game stays playable if you decline.</p>
+      <h2>Children</h2>
+      <p>The game is not directed at children under 13.</p>
+      <h2>Contact</h2>
+      <p>Privacy questions: <a href="mailto:eonandad@gmail.com">eonandad@gmail.com</a></p>
+    </div>
+  </div>
+  <script>
+    const btn = document.getElementById('langBtn');
+    const he = document.getElementById('he');
+    const en = document.getElementById('en');
+    btn.addEventListener('click', () => {
+      const showEn = he.classList.contains('hidden') === false;
+      he.classList.toggle('hidden', showEn);
+      en.classList.toggle('hidden', !showEn);
+      btn.textContent = showEn ? 'עברית' : 'English';
+      document.documentElement.lang = showEn ? 'en' : 'he';
+      document.documentElement.dir = showEn ? 'ltr' : 'rtl';
+    });
+  </script>
+</body>
+</html>
