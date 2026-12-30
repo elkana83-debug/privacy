@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>תמיכה / Support - Bounce Theorem</title><style>
+:root{--bg:#0a0e24;--card:rgba(28,36,72,.88);--gold:#e8ce98;--text:#f4f7ff;--muted:#c2cde8;--accent:#3ce8b5}
+*{box-sizing:border-box}body{margin:0;padding:28px 16px;font-family:'Segoe UI',Rubik,Arial,sans-serif;background:radial-gradient(circle at 20% 0%,#1d2a5e 0%,var(--bg) 60%);color:var(--text);line-height:1.7}
+.wrap{max-width:780px;margin:0 auto;background:var(--card);border:1.5px solid rgba(232,206,152,.55);border-radius:24px;padding:28px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid rgba(232,206,152,.28);padding-bottom:14px;margin-bottom:20px}
+h1{margin:0;font-size:1.55rem;color:var(--gold)}h2{font-size:1.15rem;color:var(--accent);margin-top:22px}
+.toggle{background:linear-gradient(180deg,#5be88b,#158c43);color:#fff;border:1.5px solid var(--gold);border-radius:999px;padding:7px 18px;font-weight:700;cursor:pointer}
+.muted{color:var(--muted);font-size:.92rem}.box{background:rgba(255,212,59,.12);border:1px solid rgba(255,212,59,.45);padding:10px 14px;border-radius:12px}
+.faq{background:rgba(16,22,50,.55);border:1px solid rgba(232,206,152,.28);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+a{color:#7dd3fc}.hidden{display:none}
+</style></head><body><div class="wrap">
+<div class="top"><h1 id="pageTitle" data-he="תמיכה - Bounce Theorem" data-en="Support - Bounce Theorem">תמיכה - Bounce Theorem</h1>
+<button type="button" class="toggle" id="langBtn">English</button></div>
+<div id="secHe" lang="he" dir="rtl">
+<h2>שאלות נפוצות</h2>
+<div class="faq"><strong>איך משחקים?</strong><br>גוררים ימינה או שמאלה כדי לסובב את הטבעות. הכדור הקופץ צריך לעבור דרך כל הפתחים לפני שהזמן נגמר. במשחק יש 1,000 שלבים.</div>
+<div class="faq"><strong>לא הצלחתי לעבור שלב</strong><br>אם הזמן נגמר או שהכדור נלכד, אפשר לנסות שוב.</div>
+<div class="faq"><strong>איך מחליפים לעברית?</strong><br>נכנסים להגדרות (Settings) ומקישים על הכפתור שעליו כתוב English.</div>
+<div class="faq"><strong>איך משנים את השליטה, הקול או הרטט?</strong><br>בהגדרות מחליפים בין גרירה לצדדים (Drag) לסיבוב עגול (Wheel), משנים את הרגישות ומפעילים או מכבים קול ורטט.</div>
+<div class="faq"><strong>איך פותחים עיצובים וקולות חדשים?</strong><br>אוספים מטבעות כשעוברים שלבים ומשתמשים בהם בחנות. אין רכישות בכסף.</div>
+<div class="faq"><strong>איפה נשמרת ההתקדמות?</strong><br>במכשיר בלבד. ניקוי נתוני האפליקציה מוחק את ההתקדמות השמורה בה. המשחק עובד בלי אינטרנט.</div>
+<h2>יצירת קשר</h2>
+<div class="box">מצאתם תקלה או יש לכם רעיון? כתבו לנו: <a href="mailto:elkana83@gmail.com" dir="ltr">elkana83@gmail.com</a><br><span class="muted">אנדרואיד 1.0.0</span></div>
+<p><a href="bounce-theorem.html">מדיניות פרטיות</a></p>
+</div>
+<div id="secEn" lang="en" dir="ltr" class="hidden">
+<h2>FAQ</h2>
+<div class="faq"><strong>How do I play?</strong><br>Drag left or right to rotate the rings. The bouncing ball needs to pass through all the gaps before time runs out. The game has 1,000 levels.</div>
+<div class="faq"><strong>I did not complete a level</strong><br>If time runs out or the ball gets trapped, you can try again.</div>
+<div class="faq"><strong>How do I change the language?</strong><br>Open Settings and tap the language button to switch between English and Hebrew.</div>
+<div class="faq"><strong>How do I change controls, sound or vibration?</strong><br>In Settings, switch between Drag and Wheel controls, adjust sensitivity, and turn sound and vibration on or off.</div>
+<div class="faq"><strong>How do I unlock new themes and sounds?</strong><br>Earn coins by completing levels and use them in the Shop. There are no purchases for real money.</div>
+<div class="faq"><strong>Where is my progress saved?</strong><br>Only on your device. Clearing the app's data deletes the progress saved in it. The game works without an internet connection.</div>
+<h2>Contact</h2>
+<div class="box">Found a bug or have an idea? Email us: <a href="mailto:elkana83@gmail.com" dir="ltr">elkana83@gmail.com</a><br><span class="muted">Android 1.0.0</span></div>
+<p><a href="bounce-theorem.html">Privacy policy</a></p>
+</div></div><script>
+const b=document.getElementById('langBtn'),he=document.getElementById('secHe'),en=document.getElementById('secEn'),t=document.getElementById('pageTitle');
+b.addEventListener('click',()=>{const s=!he.classList.contains('hidden');he.classList.toggle('hidden',s);en.classList.toggle('hidden',!s);
+document.documentElement.lang=s?'en':'he';document.documentElement.dir=s?'ltr':'rtl';t.textContent=s?t.dataset.en:t.dataset.he;b.textContent=s?'עברית':'English';});
+</script></body></html>
